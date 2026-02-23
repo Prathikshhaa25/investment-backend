@@ -8,7 +8,7 @@ CORS(app)
 def home():
     return "Backend Running Successfully 🚀"
 
-@app.route("/risk", methods=["POST"])
+@app.route("/predict", methods=["POST"])
 def risk():
     data = request.json
 
